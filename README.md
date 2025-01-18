@@ -1,3 +1,4 @@
+![Capture](https://github.com/user-attachments/assets/7e640cac-0401-4a9f-806a-088479e89720)
 # **AI Quotes Generator**  
 
 
@@ -77,8 +78,6 @@ npm start
 
 
 ---
-
-## **📸 Demo**
 
 ### **Video Demo**  
 [Watch the Demo on YouTube](https://youtu.be/lyDfav54vmY)  
