@@ -1,7 +1,3 @@
-Here’s a **README.md** tailored to your **AI Quotes Application** project submission for the Aptos hackathon:
-
----
-
 # **AI Quotes Generator**  
 
 
