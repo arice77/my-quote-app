@@ -149,7 +149,7 @@ function App() {
     setLoadingAI(true);
     try {
       const response = await fetch(
-        'https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=AIzaSyBZbARazXUUMMRl_OZnSI82kKVnnDhjvLE',
+        'https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=YOUR-API-KEY',
         {
           method: 'POST',
           headers: {
