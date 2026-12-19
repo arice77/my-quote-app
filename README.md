@@ -50,7 +50,7 @@ This application is designed for **creators, writers, and enthusiasts** looking 
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/my-quote-app.git
+git clone https://github.com/arice77/my-quote-app.git
 
 # Navigate to the project directory
 cd my-quote-app
